@@ -1,0 +1,7 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#ffffff;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+.splash{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;padding:20px;background:#ffffff;}
+.splash-img{max-width:70%;height:auto;display:block;margin-bottom:24px;border-radius:12px;}
+.loading-text{font-size:28px;color:#b65b5b;font-weight:700;}
+a{color:#b65b5b}
+@media(min-width:800px){.splash-img{max-width:45%}}
